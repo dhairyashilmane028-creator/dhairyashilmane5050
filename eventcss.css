@@ -1,0 +1,58 @@
+body {
+    background-color: black;
+}
+
+section h3 {
+    font-family: Arial, Helvetica, sans-serif;
+    color: yellow;
+    text-align: center;
+    letter-spacing: 3px;
+    font-size: 16px;
+}
+
+section h4 {
+    font-family: 'Times New Roman', Times, serif;
+    color: orange;
+    text-align: center;
+    letter-spacing: 2px;
+    font-size: 16px;
+}
+
+.carousel-container {
+    position: relative;
+    max-width: 550px;
+    margin: 0 auto;
+    overflow: hidden;
+    border-radius: 10px;
+}
+
+.carousel-image {
+    width: 100%;
+    height: 600px;
+    object-fit: cover; 
+    display: none;
+}
+
+.carousel-image.active {
+    display: block;
+}
+
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    font-size: 40px;
+}
+
+.carousel-btn.prev {
+    left: 10px;
+}
+
+.carousel-btn.next {
+    right: 10px;
+}
